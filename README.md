@@ -1,6 +1,6 @@
 # CV Maestro
 
-![CV Maestro · Project House](assets/project-house-hero.svg)
+![CV Maestro · Project House](assets/project-house-creative-hero.webp)
 
 
 CV Maestro is a MiniMax-powered resume builder for turning existing CVs into
